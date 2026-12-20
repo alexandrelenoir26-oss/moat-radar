@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:15:35.839608+00:00",
+  "updated_at": "2026-12-20T13:20:17.097180+00:00",
   "source_label": "SEC EDGAR + S&P 500 (Wikipedia)",
   "notice": "364 indices comptables exploratoires (216 complets, 148 partiels). Aucun moat ou prix de marché analysé. Ne pas interpréter comme recommandation.",
   "universe": "S&P 500",
@@ -63,7 +63,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 42,
       "quality_details": {
         "score": 42,
@@ -170,7 +170,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 71,
       "quality_details": {
         "score": 71,
@@ -273,7 +273,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 62,
       "quality_details": {
         "score": 62,
@@ -375,7 +375,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 56,
       "quality_details": {
         "score": 56,
@@ -440,8 +440,8 @@
       "valuation": null,
       "source": "SEC EDGAR / XBRL",
       "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json",
-      "asof": "2026-08-31",
-      "last_filing": "2026-10-16",
+      "asof": "2026-11-30",
+      "last_filing": "2026-12-17",
       "fundamentals": {
         "revenue": {
           "value": 74183445000,
@@ -456,9 +456,9 @@
           "tag": "NetIncomeLoss"
         },
         "assets": {
-          "value": 73597792000,
-          "period_end": "2026-08-31",
-          "filed": "2026-10-16",
+          "value": 73880970000,
+          "period_end": "2026-11-30",
+          "filed": "2026-12-17",
           "tag": "Assets"
         },
         "liabilities": null,
@@ -477,10 +477,10 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
-      "quality_financial": 62,
+      "checked_at": "2026-12-20",
+      "quality_financial": 61,
       "quality_details": {
-        "score": 62,
+        "score": 61,
         "model": "quality-financial-v2",
         "coverage": 0.75,
         "confidence": "intermédiaire",
@@ -489,12 +489,12 @@
           "operating_cash_margin": 0.166659,
           "fcf_margin": 0.156647,
           "cash_conversion": 1.477622,
-          "return_on_assets": 0.113686
+          "return_on_assets": 0.11325
         },
         "components": {
           "net_margin": 54.3,
           "operating_cash_margin": 61.9,
-          "return_on_assets": 68.4
+          "return_on_assets": 68.2
         },
         "metric_dates": {
           "net_margin": [
@@ -510,7 +510,8 @@
             "2026-08-31"
           ],
           "return_on_assets": [
-            "2026-08-31"
+            "2026-08-31",
+            "2026-11-30"
           ]
         },
         "pillars": [
@@ -583,7 +584,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 89,
       "quality_details": {
         "score": 89,
@@ -690,7 +691,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 57,
       "quality_details": {
         "score": 57,
@@ -792,7 +793,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Secteur nécessitant un modèle spécialisé (banques, assurances ou immobilier coté).",
@@ -854,7 +855,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 74,
       "quality_details": {
         "score": 74,
@@ -966,7 +967,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 53,
       "quality_details": {
         "score": 53,
@@ -1077,7 +1078,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 76,
       "quality_details": {
         "score": 76,
@@ -1185,7 +1186,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 38,
       "quality_details": {
         "score": 38,
@@ -1273,7 +1274,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 28,
       "quality_details": {
         "score": 28,
@@ -1371,7 +1372,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Secteur nécessitant un modèle spécialisé (banques, assurances ou immobilier coté).",
@@ -1433,7 +1434,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 63,
       "quality_details": {
         "score": 63,
@@ -1545,7 +1546,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 67,
       "quality_details": {
         "score": 67,
@@ -1648,7 +1649,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 74,
       "quality_details": {
         "score": 74,
@@ -1752,7 +1753,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Secteur nécessitant un modèle spécialisé (banques, assurances ou immobilier coté).",
@@ -1814,7 +1815,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 88,
       "quality_details": {
         "score": 88,
@@ -1907,7 +1908,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 88,
       "quality_details": {
         "score": 88,
@@ -2000,7 +2001,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": 75,
       "quality_details": {
         "score": 75,
@@ -2107,7 +2108,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Moins de deux indicateurs fondamentaux indépendants disponibles et comparables.",
@@ -36334,7 +36335,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 73,
       "quality_details": {
         "score": 73,
@@ -36446,7 +36447,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 45,
       "quality_details": {
         "score": 45,
@@ -36558,7 +36559,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Secteur nécessitant un modèle spécialisé (banques, assurances ou immobilier coté).",
@@ -36620,7 +36621,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 69,
       "quality_details": {
         "score": 69,
@@ -36732,7 +36733,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 100,
       "quality_details": {
         "score": 100,
@@ -36839,7 +36840,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Secteur nécessitant un modèle spécialisé (banques, assurances ou immobilier coté).",
@@ -36901,7 +36902,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 57,
       "quality_details": {
         "score": 57,
@@ -37013,7 +37014,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 87,
       "quality_details": {
         "score": 87,
@@ -37115,7 +37116,7 @@
       },
       "coverage": 4,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 72,
       "quality_details": {
         "score": 72,
@@ -37219,7 +37220,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 65,
       "quality_details": {
         "score": 65,
@@ -37331,7 +37332,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 60,
       "quality_details": {
         "score": 60,
@@ -37438,7 +37439,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 56,
       "quality_details": {
         "score": 56,
@@ -37531,7 +37532,7 @@
       },
       "coverage": 4,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Secteur nécessitant un modèle spécialisé (banques, assurances ou immobilier coté).",
@@ -37588,7 +37589,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Moins de deux indicateurs fondamentaux indépendants disponibles et comparables.",
@@ -37650,7 +37651,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 50,
       "quality_details": {
         "score": 50,
@@ -37761,7 +37762,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 34,
       "quality_details": {
         "score": 34,
@@ -37864,7 +37865,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 37,
       "quality_details": {
         "score": 37,
@@ -37967,7 +37968,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 85,
       "quality_details": {
         "score": 85,
@@ -38075,7 +38076,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 55,
       "quality_details": {
         "score": 55,
@@ -38187,7 +38188,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 67,
       "quality_details": {
         "score": 67,
@@ -38295,7 +38296,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 25,
       "quality_details": {
         "score": 25,
@@ -38393,7 +38394,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 27,
       "quality_details": {
         "score": 27,
@@ -38500,7 +38501,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 37,
       "quality_details": {
         "score": 37,
@@ -38611,7 +38612,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Secteur nécessitant un modèle spécialisé (banques, assurances ou immobilier coté).",
@@ -38673,7 +38674,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 51,
       "quality_details": {
         "score": 51,
@@ -38785,7 +38786,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 72,
       "quality_details": {
         "score": 72,
@@ -38897,7 +38898,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 63,
       "quality_details": {
         "score": 63,
@@ -39009,7 +39010,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 37,
       "quality_details": {
         "score": 37,
@@ -39111,7 +39112,7 @@
       },
       "coverage": 4,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Secteur nécessitant un modèle spécialisé (banques, assurances ou immobilier coté).",
@@ -39131,88 +39132,87 @@
       "valuation": null,
       "source": "SEC EDGAR / XBRL",
       "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000883241.json",
-      "asof": "2026-07-31",
-      "last_filing": "2026-08-26",
+      "asof": "2026-10-31",
+      "last_filing": "2026-12-17",
       "fundamentals": {
         "revenue": {
-          "value": 7054178000,
-          "period_end": "2025-10-31",
-          "filed": "2025-12-22",
+          "value": 9773958000,
+          "period_end": "2026-10-31",
+          "filed": "2026-12-17",
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
         },
         "net_income": {
-          "value": 1332220000,
-          "period_end": "2025-10-31",
-          "filed": "2025-12-22",
+          "value": 789895000,
+          "period_end": "2026-10-31",
+          "filed": "2026-12-17",
           "tag": "NetIncomeLoss"
         },
         "assets": {
-          "value": 47726263000,
-          "period_end": "2026-07-31",
-          "filed": "2026-08-26",
+          "value": 48073866000,
+          "period_end": "2026-10-31",
+          "filed": "2026-12-17",
           "tag": "Assets"
         },
         "liabilities": {
-          "value": 16574884000,
-          "period_end": "2026-07-31",
-          "filed": "2026-08-26",
+          "value": 17464659000,
+          "period_end": "2026-10-31",
+          "filed": "2026-12-17",
           "tag": "Liabilities"
         },
         "operating_cash": {
-          "value": 1518608000,
-          "period_end": "2025-10-31",
-          "filed": "2025-12-22",
+          "value": 3293604000,
+          "period_end": "2026-10-31",
+          "filed": "2026-12-17",
           "tag": "NetCashProvidedByUsedInOperatingActivities"
         },
         "capex": {
-          "value": 169454000,
-          "period_end": "2025-10-31",
-          "filed": "2025-12-22",
+          "value": 257705000,
+          "period_end": "2026-10-31",
+          "filed": "2026-12-17",
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
         }
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
-      "quality_financial": 71,
+      "checked_at": "2026-12-20",
+      "quality_financial": 66,
       "quality_details": {
-        "score": 71,
+        "score": 66,
         "model": "quality-financial-v2",
         "coverage": 1.0,
         "confidence": "élevée",
         "metrics": {
-          "net_margin": 0.188855,
-          "operating_cash_margin": 0.215278,
-          "fcf_margin": 0.191256,
-          "cash_conversion": 1.139908,
-          "return_on_assets": 0.027914,
-          "equity_ratio": 0.652709
+          "net_margin": 0.080816,
+          "operating_cash_margin": 0.336978,
+          "fcf_margin": 0.310611,
+          "cash_conversion": 4.169673,
+          "return_on_assets": 0.016431,
+          "equity_ratio": 0.636712
         },
         "components": {
-          "net_margin": 79.6,
-          "operating_cash_margin": 75.8,
-          "return_on_assets": 27.6,
-          "equity_ratio": 100.0
+          "net_margin": 43.6,
+          "operating_cash_margin": 100.0,
+          "return_on_assets": 22.1,
+          "equity_ratio": 97.8
         },
         "metric_dates": {
           "net_margin": [
-            "2025-10-31"
+            "2026-10-31"
           ],
           "operating_cash_margin": [
-            "2025-10-31"
+            "2026-10-31"
           ],
           "fcf_margin": [
-            "2025-10-31"
+            "2026-10-31"
           ],
           "cash_conversion": [
-            "2025-10-31"
+            "2026-10-31"
           ],
           "return_on_assets": [
-            "2025-10-31",
-            "2026-07-31"
+            "2026-10-31"
           ],
           "equity_ratio": [
-            "2026-07-31"
+            "2026-10-31"
           ]
         },
         "pillars": [
@@ -39275,7 +39275,7 @@
       },
       "coverage": 4,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 30,
       "quality_details": {
         "score": 30,
@@ -39378,7 +39378,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 66,
       "quality_details": {
         "score": 66,
@@ -39485,7 +39485,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Secteur nécessitant un modèle spécialisé (banques, assurances ou immobilier coté).",
@@ -39547,7 +39547,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 25,
       "quality_details": {
         "score": 25,
@@ -39655,7 +39655,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 66,
       "quality_details": {
         "score": 66,
@@ -39762,7 +39762,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Moins de deux indicateurs fondamentaux indépendants disponibles et comparables.",
@@ -39819,7 +39819,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 34,
       "quality_details": {
         "score": 34,
@@ -39926,7 +39926,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 75,
       "quality_details": {
         "score": 75,
@@ -40037,7 +40037,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 69,
       "quality_details": {
         "score": 69,
@@ -40149,7 +40149,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 81,
       "quality_details": {
         "score": 81,
@@ -40242,7 +40242,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 50,
       "quality_details": {
         "score": 50,
@@ -40354,7 +40354,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 89,
       "quality_details": {
         "score": 89,
@@ -40466,7 +40466,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 100,
       "quality_details": {
         "score": 100,
@@ -40569,7 +40569,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 52,
       "quality_details": {
         "score": 52,
@@ -40657,7 +40657,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 58,
       "quality_details": {
         "score": 58,
@@ -40759,7 +40759,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Moins de deux indicateurs fondamentaux indépendants disponibles et comparables.",
@@ -40816,7 +40816,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 55,
       "quality_details": {
         "score": 55,
@@ -40924,7 +40924,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 42,
       "quality_details": {
         "score": 42,
@@ -41036,7 +41036,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 62,
       "quality_details": {
         "score": 62,
@@ -41144,7 +41144,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 25,
       "quality_details": {
         "score": 25,
@@ -41231,7 +41231,7 @@
       },
       "coverage": 5,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Secteur nécessitant un modèle spécialisé (banques, assurances ou immobilier coté).",
@@ -41293,7 +41293,7 @@
       },
       "coverage": 6,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": 57,
       "quality_details": {
         "score": 57,
@@ -41395,7 +41395,7 @@
       },
       "coverage": 4,
       "reason": "Cours de marché et évaluation qualitative du moat non disponibles ; aucun signal de valorisation autorisé.",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "quality_financial": null,
       "quality_details": null,
       "quality_reason": "Secteur nécessitant un modèle spécialisé (banques, assurances ou immobilier coté).",
